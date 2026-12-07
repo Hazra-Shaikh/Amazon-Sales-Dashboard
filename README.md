@@ -19,13 +19,13 @@ An interactive Excel dashboard designed to analyze Amazon sales performance, tra
 
 ## 📸 Dashboard Preview
 
-![Amazon Sales Dashboard](Dashboard-preview.png)
+![Amazon Sales Dashboard](Dashboard%20preview.png)
 
 ## 📁 Project Files
 
-- `Amazon Sales Dashboard.xlsx` – Excel dashboard and analysis.
-- `Amazon-Sales-Dashboard.png` – Dashboard preview.
-
+- 📊 `Amazon Sales Dashboard.xlsx` – Excel dashboard and analysis.
+- 🖼️ `Dashboard preview.png` – Dashboard screenshot.
+  
 ## 🎯 Objective
 
 To transform sales data into meaningful insights through interactive visualizations and KPI tracking, supporting better business analysis and decision-making.
