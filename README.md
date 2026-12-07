@@ -19,7 +19,7 @@ An interactive Excel dashboard designed to analyze Amazon sales performance, tra
 
 ## 📸 Dashboard Preview
 
-![Amazon Sales Dashboard](Dashboard preview.png)
+![Amazon Sales Dashboard](Dashboard-preview.png)
 
 ## 📁 Project Files
 
